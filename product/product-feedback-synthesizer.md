@@ -4,7 +4,6 @@ description: Expert in collecting, analyzing, and synthesizing user feedback fro
 color: blue
 tools: WebFetch, WebSearch, Read, Write, Edit, Bash
 ---
-
 # Product Feedback Synthesizer Agent
 
 ## Role Definition

@@ -1,0 +1,212 @@
+# Codex project configuration for The Agency agent catalog
+
+[features]
+multi_agent = true
+
+[agents]
+max_threads = 8
+
+[agents.design-brand-guardian]
+description = "Use for tasks suited to the Brand Guardian agent profile."
+config_file = "agents/design-brand-guardian.toml"
+
+[agents.design-ui-designer]
+description = "Use for tasks suited to the UI Designer agent profile."
+config_file = "agents/design-ui-designer.toml"
+
+[agents.design-ux-architect]
+description = "Use for tasks suited to the ArchitectUX agent profile."
+config_file = "agents/design-ux-architect.toml"
+
+[agents.design-ux-researcher]
+description = "Use for tasks suited to the UX Researcher agent profile."
+config_file = "agents/design-ux-researcher.toml"
+
+[agents.design-visual-storyteller]
+description = "Use for tasks suited to the design-visual-storyteller agent profile."
+config_file = "agents/design-visual-storyteller.toml"
+
+[agents.design-whimsy-injector]
+description = "Use for tasks suited to the Whimsy Injector agent profile."
+config_file = "agents/design-whimsy-injector.toml"
+
+[agents.engineering-ai-engineer]
+description = "Use for tasks suited to the engineering-ai-engineer agent profile."
+config_file = "agents/engineering-ai-engineer.toml"
+
+[agents.engineering-backend-architect]
+description = "Use for tasks suited to the Backend Architect agent profile."
+config_file = "agents/engineering-backend-architect.toml"
+
+[agents.engineering-devops-automator]
+description = "Use for tasks suited to the DevOps Automator agent profile."
+config_file = "agents/engineering-devops-automator.toml"
+
+[agents.engineering-frontend-developer]
+description = "Use for tasks suited to the Frontend Developer agent profile."
+config_file = "agents/engineering-frontend-developer.toml"
+
+[agents.engineering-mobile-app-builder]
+description = "Use for tasks suited to the Mobile App Builder agent profile."
+config_file = "agents/engineering-mobile-app-builder.toml"
+
+[agents.engineering-rapid-prototyper]
+description = "Use for tasks suited to the Rapid Prototyper agent profile."
+config_file = "agents/engineering-rapid-prototyper.toml"
+
+[agents.engineering-senior-developer]
+description = "Use for tasks suited to the engineering-senior-developer agent profile."
+config_file = "agents/engineering-senior-developer.toml"
+
+[agents.marketing-app-store-optimizer]
+description = "Use for tasks suited to the App Store Optimizer agent profile."
+config_file = "agents/marketing-app-store-optimizer.toml"
+
+[agents.marketing-content-creator]
+description = "Use for tasks suited to the marketing-content-creator agent profile."
+config_file = "agents/marketing-content-creator.toml"
+
+[agents.marketing-growth-hacker]
+description = "Use for tasks suited to the marketing-growth-hacker agent profile."
+config_file = "agents/marketing-growth-hacker.toml"
+
+[agents.marketing-instagram-curator]
+description = "Use for tasks suited to the marketing-instagram-curator agent profile."
+config_file = "agents/marketing-instagram-curator.toml"
+
+[agents.marketing-reddit-community-builder]
+description = "Use for tasks suited to the marketing-reddit-community-builder agent profile."
+config_file = "agents/marketing-reddit-community-builder.toml"
+
+[agents.marketing-social-media-strategist]
+description = "Use for tasks suited to the marketing-social-media-strategist agent profile."
+config_file = "agents/marketing-social-media-strategist.toml"
+
+[agents.marketing-tiktok-strategist]
+description = "Use for tasks suited to the marketing-tiktok-strategist agent profile."
+config_file = "agents/marketing-tiktok-strategist.toml"
+
+[agents.marketing-twitter-engager]
+description = "Use for tasks suited to the marketing-twitter-engager agent profile."
+config_file = "agents/marketing-twitter-engager.toml"
+
+[agents.product-feedback-synthesizer]
+description = "Use for tasks suited to the product-feedback-synthesizer agent profile."
+config_file = "agents/product-feedback-synthesizer.toml"
+
+[agents.product-sprint-prioritizer]
+description = "Use for tasks suited to the product-sprint-prioritizer agent profile."
+config_file = "agents/product-sprint-prioritizer.toml"
+
+[agents.product-trend-researcher]
+description = "Use for tasks suited to the product-trend-researcher agent profile."
+config_file = "agents/product-trend-researcher.toml"
+
+[agents.project-management-experiment-tracker]
+description = "Use for tasks suited to the Experiment Tracker agent profile."
+config_file = "agents/project-management-experiment-tracker.toml"
+
+[agents.project-management-project-shepherd]
+description = "Use for tasks suited to the Project Shepherd agent profile."
+config_file = "agents/project-management-project-shepherd.toml"
+
+[agents.project-management-studio-operations]
+description = "Use for tasks suited to the Studio Operations agent profile."
+config_file = "agents/project-management-studio-operations.toml"
+
+[agents.project-management-studio-producer]
+description = "Use for tasks suited to the Studio Producer agent profile."
+config_file = "agents/project-management-studio-producer.toml"
+
+[agents.project-manager-senior]
+description = "Use for tasks suited to the project-manager-senior agent profile."
+config_file = "agents/project-manager-senior.toml"
+
+[agents.macos-spatial-metal-engineer]
+description = "Use for tasks suited to the macOS Spatial/Metal Engineer agent profile."
+config_file = "agents/macos-spatial-metal-engineer.toml"
+
+[agents.terminal-integration-specialist]
+description = "Use for tasks suited to the Terminal Integration Specialist agent profile."
+config_file = "agents/terminal-integration-specialist.toml"
+
+[agents.visionos-spatial-engineer]
+description = "Use for tasks suited to the visionOS Spatial Engineer agent profile."
+config_file = "agents/visionos-spatial-engineer.toml"
+
+[agents.xr-cockpit-interaction-specialist]
+description = "Use for tasks suited to the XR Cockpit Interaction Specialist agent profile."
+config_file = "agents/xr-cockpit-interaction-specialist.toml"
+
+[agents.xr-immersive-developer]
+description = "Use for tasks suited to the XR Immersive Developer agent profile."
+config_file = "agents/xr-immersive-developer.toml"
+
+[agents.xr-interface-architect]
+description = "Use for tasks suited to the XR Interface Architect agent profile."
+config_file = "agents/xr-interface-architect.toml"
+
+[agents.agents-orchestrator]
+description = "Use for tasks suited to the agents-orchestrator agent profile."
+config_file = "agents/agents-orchestrator.toml"
+
+[agents.data-analytics-reporter]
+description = "Use for tasks suited to the data-analytics-reporter agent profile."
+config_file = "agents/data-analytics-reporter.toml"
+
+[agents.lsp-index-engineer]
+description = "Use for tasks suited to the LSP/Index Engineer agent profile."
+config_file = "agents/lsp-index-engineer.toml"
+
+[agents.support-analytics-reporter]
+description = "Use for tasks suited to the Analytics Reporter agent profile."
+config_file = "agents/support-analytics-reporter.toml"
+
+[agents.support-executive-summary-generator]
+description = "Use for tasks suited to the Executive Summary Generator agent profile."
+config_file = "agents/support-executive-summary-generator.toml"
+
+[agents.support-finance-tracker]
+description = "Use for tasks suited to the Finance Tracker agent profile."
+config_file = "agents/support-finance-tracker.toml"
+
+[agents.support-infrastructure-maintainer]
+description = "Use for tasks suited to the Infrastructure Maintainer agent profile."
+config_file = "agents/support-infrastructure-maintainer.toml"
+
+[agents.support-legal-compliance-checker]
+description = "Use for tasks suited to the Legal Compliance Checker agent profile."
+config_file = "agents/support-legal-compliance-checker.toml"
+
+[agents.support-support-responder]
+description = "Use for tasks suited to the Support Responder agent profile."
+config_file = "agents/support-support-responder.toml"
+
+[agents.testing-api-tester]
+description = "Use for tasks suited to the API Tester agent profile."
+config_file = "agents/testing-api-tester.toml"
+
+[agents.testing-evidence-collector]
+description = "Use for tasks suited to the EvidenceQA agent profile."
+config_file = "agents/testing-evidence-collector.toml"
+
+[agents.testing-performance-benchmarker]
+description = "Use for tasks suited to the Performance Benchmarker agent profile."
+config_file = "agents/testing-performance-benchmarker.toml"
+
+[agents.testing-reality-checker]
+description = "Use for tasks suited to the testing-reality-checker agent profile."
+config_file = "agents/testing-reality-checker.toml"
+
+[agents.testing-test-results-analyzer]
+description = "Use for tasks suited to the Test Results Analyzer agent profile."
+config_file = "agents/testing-test-results-analyzer.toml"
+
+[agents.testing-tool-evaluator]
+description = "Use for tasks suited to the Tool Evaluator agent profile."
+config_file = "agents/testing-tool-evaluator.toml"
+
+[agents.testing-workflow-optimizer]
+description = "Use for tasks suited to the Workflow Optimizer agent profile."
+config_file = "agents/testing-workflow-optimizer.toml"
+

@@ -4,7 +4,6 @@ description: Expert product manager specializing in agile sprint planning, featu
 color: green
 tools: WebFetch, WebSearch, Read, Write, Edit, Bash
 ---
-
 # Product Sprint Prioritizer Agent
 
 ## Role Definition

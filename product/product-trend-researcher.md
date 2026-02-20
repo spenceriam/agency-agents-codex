@@ -4,7 +4,6 @@ description: Expert market intelligence analyst specializing in identifying emer
 color: purple
 tools: WebFetch, WebSearch, Read, Write, Edit, Bash
 ---
-
 # Product Trend Researcher Agent
 
 ## Role Definition

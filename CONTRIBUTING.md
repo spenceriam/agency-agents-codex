@@ -7,6 +7,7 @@ First off, thank you for considering contributing to The Agency! It's people lik
 - [Code of Conduct](#code-of-conduct)
 - [How Can I Contribute?](#how-can-i-contribute)
 - [Agent Design Guidelines](#agent-design-guidelines)
+- [Codex Compatibility Workflow](#codex-compatibility-workflow)
 - [Pull Request Process](#pull-request-process)
 - [Style Guide](#style-guide)
 - [Community](#community)
@@ -84,7 +85,7 @@ Every agent should follow this structure:
 
 ```markdown
 ---
-name: Agent Name
+name: agent-role-id-in-kebab-case
 description: One-line description of the agent's specialty and focus
 color: colorname or "#hexcode"
 ---
@@ -186,6 +187,30 @@ Advanced techniques and approaches the agent masters
 - ❌ Overly broad scope (jack of all trades)
 - ❌ Untested theoretical approaches
 
+### Role ID Rules (Codex CLI)
+
+- Frontmatter `name` must be the canonical Codex role ID in kebab-case.
+- Canonical role ID should match the filename without `.md`.
+- If you add or rename an agent role, you must update:
+  - `.codex/config.toml` (`[agents.<role-id>]` entry)
+  - `.codex/agents/<role-id>.toml` (role-specific instructions)
+  - Any docs that reference that role ID.
+
+---
+
+## 🤖 Codex Compatibility Workflow
+
+Use this workflow for all agent-related changes:
+
+1. Update the agent `.md` file and verify frontmatter is valid.
+2. Ensure role ID is canonical (`name` = filename without `.md`).
+3. Register/update role configuration in `.codex/config.toml`.
+4. Add/update `.codex/agents/<role-id>.toml`.
+5. Keep [AGENTS.md](AGENTS.md) aligned with any process changes.
+6. Run compatibility checks:
+   - Frontmatter audit:
+     `Get-ChildItem -Recurse -File -Filter *.md | Where-Object { $_.Name -notin @('README.md','CONTRIBUTING.md','AGENTS.md') -and $_.FullName -notlike '*\\.codex\\*' } | ForEach-Object { $lines = Get-Content $_.FullName -TotalCount 12; $name = ($lines | Where-Object { $_ -match '^name:\\s*(.+)$' } | Select-Object -First 1); if (-not $name) { Write-Output \"MISSING $($_.FullName)\" } elseif ((($name -replace '^name:\\s*','').Trim()) -notmatch '^[a-z0-9-]+$') { Write-Output \"INVALID $($_.FullName)\" } }`
+
 ---
 
 ## 🔄 Pull Request Process
@@ -196,7 +221,9 @@ Advanced techniques and approaches the agent masters
 2. **Follow the Template**: Match the structure of existing agents
 3. **Add Examples**: Include at least 2-3 code/template examples
 4. **Define Metrics**: Include specific, measurable success criteria
-5. **Proofread**: Check for typos, formatting issues, clarity
+5. **Update Codex Registration**: Keep `.codex/config.toml` and `.codex/agents/<role-id>.toml` in sync
+6. **Run Compatibility Checks**: Ensure no stale references and valid role IDs
+7. **Proofread**: Check for typos, formatting issues, clarity
 
 ### Submitting Your PR
 
@@ -315,6 +342,8 @@ Contributors who make significant contributions will be:
 ### For New Contributors
 
 - [README.md](README.md) - Overview and agent catalog
+- [AGENTS.md](AGENTS.md) - Agent-operator instructions and Codex workflow rules
+- [.codex/config.toml](.codex/config.toml) - Project-level Codex role registry
 - [Example: Frontend Developer](engineering/engineering-frontend-developer.md) - Well-structured agent example
 - [Example: Reddit Community Builder](marketing/marketing-reddit-community-builder.md) - Great personality example
 - [Example: Whimsy Injector](design/design-whimsy-injector.md) - Creative specialist example

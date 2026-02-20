@@ -23,14 +23,19 @@ Born from a Reddit thread and months of iteration, **The Agency** is a collectio
 
 ## ⚡ Quick Start
 
-### Option 1: Use with Claude Code (Recommended)
+### Option 1: Use with Codex CLI (Recommended)
 
 ```bash
-# Copy agents to your Claude Code directory
-cp -r agency-agents/* ~/.claude/agents/
+# Open this repository in Codex CLI
+cd agency-agents-codex
+codex
 
-# Now activate any agent in your Claude Code sessions:
-# "Hey Claude, activate Frontend Developer mode and help me build a React component"
+# If needed, enable multi-agent support from /experimental and restart Codex.
+# This repo also includes project config at .codex/config.toml (multi_agent = true).
+
+# Spawn using canonical role IDs from each agent file's frontmatter:
+# "Spawn `engineering-frontend-developer` to build a React component and wait for results."
+# Use /agent to inspect or steer active sub-agent threads.
 ```
 
 ### Option 2: Use as Reference
@@ -41,7 +46,8 @@ Each agent file contains:
 - Technical deliverables with code examples
 - Success metrics & communication style
 
-Browse the agents below and copy/adapt the ones you need!
+Browse the agents below and adapt the ones you need.
+For operator-focused instructions, read [AGENTS.md](AGENTS.md).
 
 ---
 
@@ -318,13 +324,14 @@ Born from a Reddit discussion about AI agent specialization. Thanks to the commu
 
 Special recognition to the 50+ Redditors who requested this within the first 12 hours - you proved there's demand for real, specialized AI agent systems.
 
+This Codex-oriented adaptation acknowledges the original repository: [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents).
+
 ---
 
 ## 💬 Community
 
 - **GitHub Discussions**: [Share your success stories](https://github.com/msitarzewski/agency-agents/discussions)
 - **Issues**: [Report bugs or request features](https://github.com/msitarzewski/agency-agents/issues)
-- **Reddit**: Join the conversation on r/ClaudeAI
 - **Twitter/X**: Share with #TheAgency
 
 ---
@@ -332,10 +339,10 @@ Special recognition to the 50+ Redditors who requested this within the first 12 
 ## 🚀 Get Started
 
 1. **Browse** the agents above and find specialists for your needs
-2. **Copy** the agents to `~/.claude/agents/` for Claude Code integration
-3. **Activate** agents by referencing them in your Claude conversations
-4. **Customize** agent personalities and workflows for your specific needs
-5. **Share** your results and contribute back to the community
+2. **Read** [AGENTS.md](AGENTS.md) for Codex CLI operating conventions
+3. **Run** Codex CLI in this repo and spawn roles by canonical role ID (frontmatter `name`)
+4. **Use** `/agent` to inspect and steer multi-agent workflows
+5. **Customize** agent personalities/workflows for your specific needs and contribute back
 
 ---
 
